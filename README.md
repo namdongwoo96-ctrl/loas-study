@@ -12,4 +12,4 @@ Machine Vision → AI Vision Study
 - ROS2
 - Final Project
 
-## Git Branch Practice - MAIN
+## Git Branch Practice - MERGED
